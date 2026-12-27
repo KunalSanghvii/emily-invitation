@@ -136,6 +136,8 @@ html.gate-on,html.gate-on body{height:100%;overflow:hidden}
 }
 .invitation-message p{margin:0}
 .invitation-message p+p{margin-top:1em}
+.parents span{font-family:var(--label);font-size:.8rem;letter-spacing:.18em;color:var(--rose-deep)}
+.parents strong{font-size:1.1em;font-style:italic;font-weight:600;color:var(--ink)}
 .orn{display:flex;align-items:center;gap:.9rem;color:var(--gold);width:min(70%,260px)}
 .orn::before,.orn::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
 .orn::after{background:linear-gradient(270deg,transparent,var(--gold))}
@@ -184,7 +186,7 @@ html.gate-on,html.gate-on body{height:100%;overflow:hidden}
 .dress strong{font-style:italic;font-weight:500;font-size:clamp(1.8rem,8vw,2.4rem)}
 .gift{margin:.2rem 0 0;display:flex;flex-direction:column;align-items:center;gap:.7rem;color:var(--gold)}
 .gift .env-ico{width:44px}
-.gift strong{font-family:var(--label);font-weight:500;font-size:clamp(1rem,4.6vw,1.25rem);letter-spacing:.34em;text-transform:uppercase;color:var(--rose-deep);padding-left:.34em}
+.gift strong{font-family:var(--label);font-weight:500;font-size:clamp(1rem,4.6vw,1.25rem);letter-spacing:.12em;color:var(--rose-deep);max-width:26ch;text-wrap:balance}
 .reply{margin:0;font-family:var(--label);font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--mauve)}
 .phone{margin:-.4rem 0 0;font-size:clamp(2rem,9vw,2.6rem);font-weight:500;letter-spacing:.04em;font-variant-numeric:tabular-nums}
 
@@ -269,6 +271,7 @@ html.gate-on,html.gate-on body{height:100%;overflow:hidden}
     <div class="invitation-message reveal">
       <p>Queridos familiares y amigos: nos sentimos muy emocionados de poder compartir con ustedes un momento tan especial como los quince años de nuestra querida Emily, quien comienza una etapa llena de ilusión y mucho amor.</p>
       <p>Espero poder contar con su presencia y que sean parte del sueño de nuestra hija, ya que estoy segura de que su presencia llenará su corazón.</p>
+      <p class="parents"><span>Sus Padres:</span><br><strong>Henry Arias &amp; Fernanda Arias</strong></p>
     </div>
     <div class="orn reveal" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#star"/></svg></div>
 
@@ -303,7 +306,7 @@ html.gate-on,html.gate-on body{height:100%;overflow:hidden}
     <h2 class="eyebrow" id="h-details"><span>Detalles</span></h2>
     <p class="dress"><span>Código de vestimenta</span><strong>Formal</strong></p>
     <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#star"/></svg></div>
-    <p class="gift"><strong>LLUVIA DE SOBRES</strong><svg class="env-ico" viewBox="0 0 48 34" aria-hidden="true"><rect x="2" y="2" width="44" height="30" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 4L24 20L45 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></p>
+    <p class="gift"><strong>Sobre Cerrado el día de la Recepción</strong><svg class="env-ico" viewBox="0 0 48 34" aria-hidden="true"><rect x="2" y="2" width="44" height="30" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 4L24 20L45 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></p>
   </section>
 
   <section class="block reveal" aria-labelledby="h-rsvp">
